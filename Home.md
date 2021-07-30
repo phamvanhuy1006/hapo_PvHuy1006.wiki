@@ -4,7 +4,7 @@
 ## Hiện tại em đang là thực tập sinh tại Haposoft
 ***
 
-![https://haposoft.com/assets/front/img/big-logo.png](hapo)
+[https://haposoft.com/assets/front/img/big-logo.png](hapo)
 
 ***
 
