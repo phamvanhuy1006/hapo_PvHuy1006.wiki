@@ -4,10 +4,10 @@
 ## Hiện tại em đang là thực tập sinh tại Haposoft
 ![https://haposoft.com/assets/front/img/big-logo.png](hapo)
 ##Sở thích của em là 
-### ### * Đá bóng
-### ### * Đọc sách
-### ### * Nghe nhạc
-### ### * Chơi game
+###  * Đá bóng
+###  * Đọc sách
+###  * Nghe nhạc
+###  * Chơi game
 > > 
 ***
 
